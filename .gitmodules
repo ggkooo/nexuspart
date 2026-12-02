@@ -1,0 +1,8 @@
+[submodule "b-nexuspart"]
+	path = b-nexuspart
+	url = git@github.com:ggkooo/b-nexuspart.git
+	branch = master
+[submodule "f-nexuspart"]
+	path = f-nexuspart
+	url = git@github.com:ggkooo/f-nexuspart.git
+	branch = master
