@@ -4,7 +4,7 @@
 
 **Workspace that groups every NexusPart repository**
 
-![Repositories](https://img.shields.io/badge/repositories-2-blue)
+![Repositories](https://img.shields.io/badge/repositories-3-blue)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
@@ -25,15 +25,17 @@ This repository doesn't hold any code of its own: it pins each project as a Git 
 |---|---|---|
 | [`b-nexuspart`](https://github.com/ggkooo/b-nexuspart) | Inventory API: multi-tenant companies, categories, items with dynamic attributes, stock per location, circuits, low-stock alerts, auth and a round-robin gateway | Laravel 13, PHP 8.3 |
 | [`f-nexuspart`](https://github.com/ggkooo/f-nexuspart) | Inventory dashboard: searchable stock table, product modals, stock issues, restock and recent changes | React 19, TypeScript, Vite, Tailwind CSS |
+| [`s-nexuspart`](https://github.com/ggkooo/s-nexuspart) | Price and catalog collector: polite store crawling, price history and exact model identification, starting with ESP32 on Mercado Livre | Node.js 24, TypeScript, SQLite |
 
-The prefix tells the role of each repository: `b-` backend, `f-` frontend.
+The prefix tells the role of each repository: `b-` backend, `f-` frontend, `s-` scraper.
 
 ## Project structure
 
 ```
 nexuspart/
 ├── b-nexuspart/   # Inventory API
-└── f-nexuspart/   # Inventory dashboard
+├── f-nexuspart/   # Inventory dashboard
+└── s-nexuspart/   # Price and catalog collector
 ```
 
 ## Getting started
@@ -59,7 +61,7 @@ Each submodule is pinned to a specific commit. To move them all to the latest co
 
 ```bash
 git submodule update --remote
-git add b-nexuspart f-nexuspart
+git add b-nexuspart f-nexuspart s-nexuspart
 git commit -m "chore: update the repositories"
 ```
 
