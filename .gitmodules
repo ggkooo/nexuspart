@@ -6,3 +6,7 @@
 	path = f-nexuspart
 	url = git@github.com:ggkooo/f-nexuspart.git
 	branch = master
+[submodule "s-nexuspart"]
+	path = s-nexuspart
+	url = git@github.com:ggkooo/s-nexuspart.git
+	branch = master
